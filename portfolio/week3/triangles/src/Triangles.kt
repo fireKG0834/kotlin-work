@@ -16,7 +16,7 @@ fun triangleArea(sides: Triangle): Double {
     require(isValidTriangle(sides)) { "Invalid triangle sides: $sides" }
     val (a, b, c) = sides
     val s = (a + b + c) / 2
-    return sqrt(s * (s - a) * (s - b) * (s - c))
+    return sqrt(s * (s - a) * (s - b) * (s - c))  //herons 
 }
 
 
